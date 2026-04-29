@@ -1,46 +1,73 @@
-# 👋 Hi, I'm Paras Kadam
+<!-- Typing Animation -->
 
-🎓 Data Science Student | 💻 Tech Enthusiast | 🚀 Future Developer
+<h1 align="center">Hi 👋, I'm Paras Kadam</h1>
+<h3 align="center">📊 Data Science Student | 💻 Developer | 🚀 Tech Enthusiast</h3>
+
+<p align="center">
+  <img src="https://readme-typing-svg.herokuapp.com?color=00F7FF&center=true&vCenter=true&width=500&lines=Data+Science+Student;Learning+AI+%26+Machine+Learning;Building+Projects;Always+Growing+🚀">
+</p>
 
 ---
 
 ## 🧑‍💻 About Me
-- 🎓 Currently studying Computer Science (Data Science)
-- 📊 Interested in Data Analysis, AI & Machine Learning
-- 🌱 Learning Python, SQL, and Data Visualization
-- ⚡ Goal: Become a skilled Data Scientist
+
+* 🎓 Data Science student passionate about technology
+* 🤖 Currently learning AI, Machine Learning & Python
+* 💡 Love solving real-world problems using data
+* 📈 Improving coding skills every day
 
 ---
 
 ## 🚀 Featured Projects
-- 🔹 **APSIT Canteen Project**  
-  👉 A system for managing canteen orders and operations  
 
-- 🔹 **Location Sharing App (LocoGPS)**  
-  👉 Real-time location tracking between two users  
-
-- 🔹 **Bank System (C Program)**  
-  👉 Basic banking operations using C language  
+* 🔹 **APSIT Mini Project**
+* 🔹 **Locopair (Location Sharing App)**
+* 🔹 **Bank System (C Project)**
 
 ---
 
-## 📈 Contribution Activity
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=paraskadam81-crypto&show_icons=true&theme=tokyonight)
+## 📈 GitHub Stats
 
-![GitHub Streak](https://streak-stats.demolab.com/?user=paraskadam81-crypto&theme=tokyonight)
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=Paras-kadam&show_icons=true&theme=tokyonight" />
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=Paras-kadam&theme=tokyonight" />
+</p>
 
 ---
 
-## 📊 Most Used Languages
-![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=paraskadam81-crypto&layout=compact&theme=tokyonight)
+## 🛠️ Tech Stack
+
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=c,java,javascript,python,git,github" />
+</p>
+
+---
+
+## 📊 Contribution Graph
+
+[![Paras's github activity graph](https://github-readme-activity-graph.vercel.app/graph?username=Paras-kadam\&theme=tokyo-night)](https://github.com/Paras-kadam)
 
 ---
 
 ## 🤝 Let's Connect
-- 📧 Email: paraskadam81@gmail.com
-- 💼 LinkedIn: (add your link here)
-- 🌐 Portfolio: (optional)
+
+<p align="center">
+  <a href="mailto:paraskadam81@gmail.com">
+    <img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white"/>
+  </a>
+
+  <!-- Add LinkedIn later -->
+
+</p>
 
 ---
 
-⭐ *"Always learning, always building."*
+## 👀 Profile Views
+
+<p align="center">
+  <img src="https://komarev.com/ghpvc/?username=Paras-kadam&label=Profile%20views&color=0e75b6&style=flat" />
+</p>
+
+---
+
+⭐ *"Keep building. Keep learning. Keep growing."*
